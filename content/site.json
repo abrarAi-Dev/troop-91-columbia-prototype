@@ -1,1 +1,86 @@
-{"activities":[{"text":"Weekend campouts and outdoor skills.","title":"Camping"},{"text":"Trails, map skills, and backpacking basics.","title":"Hiking"},{"text":"Bigger challenges as Scouts grow.","title":"High adventure"},{"text":"Canoeing, kayaking, and sailing opportunities.","title":"Water skills"},{"text":"Confidence, safety, and teamwork.","title":"Climbing"},{"text":"Youth led planning with adult guidance.","title":"Leadership"},{"text":"Helping the community and caring for places.","title":"Service"},{"text":"Campfires, games, and lifetime friends.","title":"Friendship"}],"contactText":"Email the troop for meeting and joining information. Please do not send youth personal information through this public page.","heroText":"Troop 91 helps young people build confidence outdoors through camping, hiking, leadership, service, and friendship.","leaders":[{"name":"Mr. Jerry Hilbish","note":"Confirm public listing and preferred contact method before launch.","role":"Scoutmaster"},{"name":"To confirm","note":"Add only with permission.","role":"Committee Chair"},{"name":"To confirm","note":"Use a monitored troop email, not a youth contact.","role":"New Family Contact"}],"meetingPlace":"Seven Oaks Presbyterian Church, Columbia, SC","meetingTime":"To confirm with troop leaders","whoCanJoin":"Youth ages 11 to 17, with details to confirm"}
+{
+  "activities": [
+    {
+      "title": "Great outdoors",
+      "text": "Fresh air, trails, water, and room to grow."
+    },
+    {
+      "title": "Camping",
+      "text": "Weekend campouts and outdoor skills."
+    },
+    {
+      "title": "High adventure",
+      "text": "Bigger challenges as Scouts grow."
+    },
+    {
+      "title": "Hiking",
+      "text": "Trails, map skills, and confidence on foot."
+    },
+    {
+      "title": "Backpacking",
+      "text": "Carry what you need and travel light."
+    },
+    {
+      "title": "Climbing",
+      "text": "Confidence, safety, and teamwork."
+    },
+    {
+      "title": "Canoeing",
+      "text": "Paddle skills and calm water teamwork."
+    },
+    {
+      "title": "Kayaking",
+      "text": "Balance, safety, and fun on the water."
+    },
+    {
+      "title": "Sailing",
+      "text": "Wind, knots, and crew responsibility."
+    },
+    {
+      "title": "Horseback riding",
+      "text": "A classic outdoor adventure from the old troop page."
+    },
+    {
+      "title": "Leadership",
+      "text": "Youth led planning with adult guidance."
+    },
+    {
+      "title": "Games and teamwork",
+      "text": "Patrol spirit, friendly challenge, and trust."
+    },
+    {
+      "title": "Campfires",
+      "text": "Stories, songs, and quiet time under the sky."
+    },
+    {
+      "title": "Service",
+      "text": "Making the world a better place, starting nearby."
+    },
+    {
+      "title": "Lifetime friends",
+      "text": "Friendship that can last long after the campout ends."
+    }
+  ],
+  "contactText": "Email the troop for meeting and joining information. Please do not send youth personal information through this public page.",
+  "heroText": "Scout Me In. Troop 91 helps young people build confidence outdoors through camping, hiking, leadership, service, and friendship. The troop has welcomed girls since 2019.",
+  "leaders": [
+    {
+      "name": "Mr. Jerry Hilbish",
+      "note": "Confirm public listing and preferred contact method before launch.",
+      "role": "Scoutmaster"
+    },
+    {
+      "name": "To confirm",
+      "note": "Add only with permission.",
+      "role": "Committee Chair"
+    },
+    {
+      "name": "To confirm",
+      "note": "Use a monitored troop email, not a youth contact.",
+      "role": "New Family Contact"
+    }
+  ],
+  "meetingPlace": "Seven Oaks Presbyterian Church, Columbia, SC",
+  "meetingTime": "To confirm with troop leaders",
+  "whoCanJoin": "Youth ages 11 to 17, with details to confirm"
+}

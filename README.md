@@ -56,6 +56,12 @@ After transfer, update:
 8. Remove the prototype banner, noindex meta tag, and robots disallow rule only after leader approval.
 9. Archive the old site content before replacing it.
 
+## Carried over from the old sites
+
+The prototype now carries forward the old .com invitation, activity list, Scout Me In wording, girls welcomed since 2019, Seven Oaks Presbyterian Church meeting place, 1949 founding, info email, and old phone numbers in a clearly marked history archive. It also preserves the .org Etowah Creek District history and Lorie McGraw lead without presenting old district contacts as current.
+
+The Indian Waters Council logo is shown in the header, gallery lockup, and footer for leader review. Old photo and graphic files are linked to their original troop91bsa.com locations instead of copied into this public repository. Restore exact images only after image rights and youth photo permission are confirmed. Approved troop photos should replace the photo slots before launch.
+
 ## Public content safety
 
 This repository is public when hosted free on GitHub Pages. Never add:
