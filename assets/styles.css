@@ -468,3 +468,5 @@ h3 { font-size: 1.45rem; }
   .reveal { opacity: 1; transform: none; }
   .spark-canvas { display: none; }
 }
+
+.section[id], .legacy-strip[id] { scroll-margin-top: 118px; }
