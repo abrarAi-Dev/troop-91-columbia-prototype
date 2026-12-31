@@ -60,7 +60,7 @@ After transfer, update:
 
 The prototype now carries forward the old .com invitation, activity list, Scout Me In wording, girls welcomed since 2019, Seven Oaks Presbyterian Church meeting place, 1949 founding, info email, and old phone numbers in a clearly marked history archive. It also preserves the .org Etowah Creek District history and Lorie McGraw lead without presenting old district contacts as current.
 
-The Indian Waters Council logo is shown in the header, gallery lockup, and footer for leader review. Old photo and graphic files are linked to their original troop91bsa.com locations instead of copied into this public repository. Restore exact images only after image rights and youth photo permission are confirmed. Approved troop photos should replace the photo slots before launch.
+The Indian Waters Council logo is shown in the header, gallery lockup, and footer for leader review. AB reported on Dec 30, 2026 that Mr. Hilbish gave permission to reuse the old site logos, photos, graphics, and information. The Scout Me In photo, Scout Me In graphic, character badge, and Etowah Creek District banner are copied into assets/legacy and embedded in the prototype. Two old .org GIF files, swelcome.gif and l-forest.gif, returned 404 and could not be restored.
 
 ## Public content safety
 
