@@ -11,6 +11,10 @@ The troop has two old domains:
 
 The plan is one modern site, with troop91bsa.org as the main address after domain recovery and troop91bsa.com redirecting to it. Families should not have to guess which old page is current.
 
+## Interactive experience
+
+The prototype includes a rotating adventure word, animated trail and compass, hero photo tilt, adventure marquee, scroll reveal, adventure style picker, tappable history timeline, first visit planner with a reviewable email draft, photo lightbox, FAQ accordions, trail progress bar, campfire sparks, active navigation, and back to top. Motion respects reduced motion settings.
+
 ## How leaders edit content
 
 Open `/admin/` on the published site and sign in with an approved GitHub account.

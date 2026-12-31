@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
+  <div class="trail-progress" aria-hidden="true"><span data-progress></span></div>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="draft-banner" role="note">
     <strong>Prototype for leader review.</strong>
@@ -42,6 +43,7 @@
         <p class="kicker">Scouts BSA Troop 91 · Scouting in Columbia since 1949</p>
         <h1>Are you ready for adventure?</h1>
         <p class="lead" data-site="heroText">Scout Me In. Troop 91 helps young people build confidence outdoors through camping, hiking, leadership, service, and friendship. The troop has welcomed girls since 2019.</p>
+        <p class="rotating-line">Next adventure: <strong data-rotating>Camping</strong><span class="cursor-dot" aria-hidden="true"></span></p>
         <div class="hero-actions">
           <a class="button primary" href="#join">Plan a visit</a>
           <a class="button secondary" href="#about">Meet the troop</a>
@@ -60,6 +62,11 @@
             <dd data-site="whoCanJoin">Youth ages 11 to 17, with details to confirm</dd>
           </div>
         </dl>
+        <div class="hero-stats" aria-label="Troop 91 highlights">
+          <div><strong data-count-years>77</strong><span>years since 1949</span></div>
+          <div><strong data-count="16">16</strong><span>adventure interests</span></div>
+          <div><strong data-count="2">2</strong><span>old domains, one home</span></div>
+        </div>
       </div>
       <div class="hero-art">
         <img class="hero-photo" src="assets/legacy/Girlsscout-me-in-webdam-562x341.png" alt="Scouts canoeing with Scout Me In artwork from the old Troop 91 website">
@@ -93,6 +100,7 @@
       </div>
     </section>
 
+    <div class="adventure-marquee" aria-hidden="true"><div class="marquee-track"><span>Camping</span><span>Canoeing</span><span>Hiking</span><span>Climbing</span><span>Sailing</span><span>Leadership</span><span>Campfires</span><span>Service</span><span>Lifetime friends</span><span>Camping</span><span>Canoeing</span><span>Hiking</span><span>Climbing</span><span>Sailing</span><span>Leadership</span><span>Campfires</span><span>Service</span><span>Lifetime friends</span></div></div>
     <section class="legacy-strip" aria-labelledby="legacy-title">
       <div>
         <p class="kicker">From the old Troop 91 page</p>
@@ -149,7 +157,62 @@
         <h2>What Scouts do here</h2>
         <p>Activities below come from the troop public page and can be edited by leaders in the admin editor.</p>
       </div>
+      <div class="adventure-picker" role="group" aria-label="Choose an adventure style">
+        <button type="button" class="picker-button active" data-filter="all">All adventures</button>
+        <button type="button" class="picker-button" data-filter="water">On the water</button>
+        <button type="button" class="picker-button" data-filter="trail">On the trail</button>
+        <button type="button" class="picker-button" data-filter="team">Team and character</button>
+      </div>
+      <p class="picker-message" data-picker-message aria-live="polite">Pick a trail. The cards below will light up with matching adventures.</p>
       <div class="activity-grid" data-activities></div>
+    </section>
+
+    <section class="section timeline-section" id="timeline">
+      <div class="section-head">
+        <p class="kicker">Tap through the trail</p>
+        <h2>From 1949 to your first visit</h2>
+        <p>Choose a marker. The story changes below, like turning pages in a troop logbook.</p>
+      </div>
+      <div class="timeline-controls" role="tablist" aria-label="Troop 91 history">
+        <button type="button" class="timeline-button active" data-timeline="1949">1949</button>
+        <button type="button" class="timeline-button" data-timeline="2019">2019</button>
+        <button type="button" class="timeline-button" data-timeline="today">Today</button>
+        <button type="button" class="timeline-button" data-timeline="visit">Your visit</button>
+      </div>
+      <article class="timeline-panel" aria-live="polite">
+        <span data-timeline-year>1949</span>
+        <h3 data-timeline-title>Troop 91 begins in Columbia</h3>
+        <p data-timeline-body>The troop was established in 1949. Generations of Scouts have learned outdoor skills, leadership, service, and friendship under the same troop number.</p>
+      </article>
+    </section>
+
+    <section class="section visit-planner" id="visit-planner">
+      <div>
+        <p class="kicker">Try it now</p>
+        <h2>Build your first visit</h2>
+        <p>Pick what sounds fun. We will shape a simple first step and prepare an email you can review before sending. Nothing is submitted from this page.</p>
+      </div>
+      <div class="planner-card">
+        <label for="interest-select">I am most curious about</label>
+        <select id="interest-select" data-interest>
+          <option value="camping and campfires">Camping and campfires</option>
+          <option value="canoeing, kayaking, and sailing">Canoeing, kayaking, and sailing</option>
+          <option value="hiking and backpacking">Hiking and backpacking</option>
+          <option value="climbing and high adventure">Climbing and high adventure</option>
+          <option value="leadership, games, and teamwork">Leadership, games, and teamwork</option>
+          <option value="service and making lifetime friends">Service and lifetime friends</option>
+        </select>
+        <label for="visitor-select">Who is visiting</label>
+        <select id="visitor-select" data-visitor>
+          <option value="a new Scout and parent">A new Scout and parent</option>
+          <option value="a Scout transferring from another troop">A Scout transferring from another troop</option>
+          <option value="a family exploring Scouting for the first time">A family exploring Scouting</option>
+          <option value="an adult interested in helping">An adult interested in helping</option>
+        </select>
+        <p class="planner-result" data-planner-result aria-live="polite"></p>
+        <a class="button primary" data-planner-email href="mailto:info@troop91bsa.org">Prepare my email</a>
+        <small>Review the email before sending. Meeting day and time still need leader confirmation.</small>
+      </div>
     </section>
 
     <section class="section gallery" id="gallery">
@@ -228,6 +291,16 @@
       <div class="leader-list" data-leaders></div>
     </section>
 
+    <section class="section faq" id="faq">
+      <div class="section-head"><h2>Questions new families ask</h2><p>Tap a question. Clear answers, no hunting through old pages.</p></div>
+      <div class="faq-list">
+        <details><summary>Where does Troop 91 meet?</summary><p>Seven Oaks Presbyterian Church in Columbia, SC. The meeting day and time are being confirmed with troop leaders for this new site.</p></details>
+        <details><summary>Who can join?</summary><p>The old troop page welcomed girls ages 10 to 17 and noted girls have been welcomed since 2019. Leaders will confirm current age and troop structure wording before launch.</p></details>
+        <details><summary>What adventures does the troop offer?</summary><p>Camping, hiking, backpacking, climbing, canoeing, kayaking, sailing, horseback riding, leadership, games, teamwork, campfires, service, and lifetime friends.</p></details>
+        <details><summary>How do we start?</summary><p>Email info@Troop91BSA.org after leaders confirm the mailbox is monitored, or use the visit planner above to prepare a message.</p></details>
+      </div>
+    </section>
+
     <section class="section contact" id="contact">
       <div>
         <h2>Contact Troop 91</h2>
@@ -251,6 +324,13 @@
     <p><small>© <span data-year></span> Troop 91. Public content only. Photos need permission before posting.</small></p>
   </footer>
 
+  <dialog class="lightbox" data-lightbox aria-label="Enlarged Troop 91 image">
+    <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close enlarged image">Close</button>
+    <img data-lightbox-img alt="">
+    <p data-lightbox-caption></p>
+  </dialog>
+  <button type="button" class="back-top" data-back-top aria-label="Back to top">Top</button>
+  <canvas class="spark-canvas" data-sparks aria-hidden="true"></canvas>
   <script src="assets/app.js" defer></script>
 </body>
 </html>
