@@ -1,0 +1,70 @@
+# Update repo if this project moves to a Troop 91 or council GitHub organization.
+backend:
+  name: github
+  repo: abrarAi-Dev/troop-91-columbia-prototype
+  branch: main
+
+media_folder: assets/uploads
+public_folder: /assets/uploads
+publish_mode: simple
+site_url: https://abrarai-dev.github.io/troop-91-columbia-prototype/
+display_url: https://abrarai-dev.github.io/troop-91-columbia-prototype/
+logo_url: https://abrarai-dev.github.io/troop-91-columbia-prototype/
+
+collections:
+  - name: site
+    label: Site Content
+    files:
+      - name: site
+        label: Main Site Details
+        file: content/site.json
+        fields:
+          - { label: Hero Text, name: heroText, widget: text }
+          - { label: Meeting Place, name: meetingPlace, widget: string }
+          - { label: Meeting Time, name: meetingTime, widget: string }
+          - { label: Who Can Join, name: whoCanJoin, widget: string }
+          - { label: Contact Text, name: contactText, widget: text }
+          - label: Activities
+            name: activities
+            widget: list
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Text, name: text, widget: text }
+          - label: Adult Leaders
+            name: leaders
+            widget: list
+            fields:
+              - { label: Role, name: role, widget: string }
+              - { label: Name, name: name, widget: string }
+              - { label: Public Note, name: note, widget: text }
+
+  - name: announcements
+    label: Announcements
+    files:
+      - name: announcements
+        label: Announcements List
+        file: content/announcements.json
+        fields:
+          - label: Items
+            name: items
+            widget: list
+            fields:
+              - { label: Date, name: date, widget: datetime, format: YYYY-MM-DD, date_format: YYYY-MM-DD, time_format: false }
+              - { label: Title, name: title, widget: string }
+              - { label: Body, name: body, widget: text }
+
+  - name: events
+    label: Events
+    files:
+      - name: events
+        label: Events List
+        file: content/events.json
+        fields:
+          - label: Items
+            name: items
+            widget: list
+            fields:
+              - { label: Date, name: date, widget: datetime, format: YYYY-MM-DD, date_format: YYYY-MM-DD, time_format: false }
+              - { label: Title, name: title, widget: string }
+              - { label: Details, name: details, widget: text }
+              - { label: Location, name: location, widget: string, required: false }
